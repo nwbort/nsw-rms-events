@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "lastPublished": 1797598382000,
+  "lastPublished": 1797683012000,
   "layerName": "MajorEvent",
   "rights": {
     "copyright": "Transport for NSW",
@@ -1529,140 +1529,6 @@
     },
     {
       "type": "Feature",
-      "id": 296555,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.2266553,
-          -33.9045443
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": false,
-        "isNewIncident": true,
-        "publicTransport": "<p>Visit <a href=\"https://transportnsw.info/events/2026/12/royal-randwick-race-day\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip</p>",
-        "impactingNetwork": false,
-        "subCategoryB": null,
-        "arrangementAttachments": [],
-        "isInitialReport": false,
-        "created": 1796603163000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Allow extra travel time",
-        "adviceB": "Use public transport",
-        "adviceC": " ",
-        "end": 1797667200000,
-        "hideEndDate": true,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1796603163747,
-        "otherAdvice": "<p><strong>Royal Randwick Race Day at Royal Randwick Racecourse</strong>. First race from 12.35pm, last race from 6pm.</p><p>Traffic will be heavier than usual on Anzac Pde, Doncaster Ave, High St, Alison Rd and Darley Rd as crowds travel to and from the event.</p><p>Motorists should allow extra travel time and be aware of increased pedestrian activity on local roads.</p>",
-        "arrangementElements": [],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1797598800000,
-        "displayName": "Race Day",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "Royal Randwick Racecourse",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "approaching",
-            "mainStreet": "Anzac Parade, Alison Road, High Street",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "Randwick",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 296556,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.3393393,
-          -33.4273378
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": false,
-        "isNewIncident": true,
-        "publicTransport": "<p>Visit <a href=\"https://transportnsw.info/events/2026/12/carols-in-stadium\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
-        "impactingNetwork": false,
-        "subCategoryB": null,
-        "arrangementAttachments": [],
-        "isInitialReport": false,
-        "created": 1796603274000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Allow extra travel time",
-        "adviceB": "Exercise caution",
-        "adviceC": " ",
-        "end": 1797678900000,
-        "hideEndDate": true,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1796603275333,
-        "otherAdvice": "<p><strong>Carols in the Stadium at polytec Stadium in Gosford</strong>. Carols start from 6pm and finishes at 9pm</p><p>Traffic will be heavier than usual on roads approaching the stadium as attendees travel to and from the stadium. Allow extra travel time and use local parking. </p><p>Dane Drive will be closed from 3.30pm between the Central Coast Highway and Donnison Street and will reopen once crowds have cleared the area</p>",
-        "arrangementElements": [],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1797598800000,
-        "displayName": "Carols",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "Central Coast Highway",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "between",
-            "mainStreet": "Dane Drive",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Central Coast",
-            "secondLocation": "Donnison Street",
-            "suburb": "Gosford",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 296559,
       "geometry": {
         "type": "Point",
@@ -1873,174 +1739,6 @@
             "region": "South Coast",
             "secondLocation": "",
             "suburb": "Wollongong",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 296552,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.223285,
-          -33.889348
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": false,
-        "isNewIncident": false,
-        "publicTransport": "<p>Travel on public transport is included in your ticket. Visit <a href=\"https://transportnsw.info/events\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
-        "impactingNetwork": false,
-        "subCategoryB": null,
-        "arrangementAttachments": [
-          {
-            "displayName": "Moore-Park-events-transport-map",
-            "fileName": "Moore-Park-events-transport-map.pdf",
-            "fileType": "PDF",
-            "linkName": "Moore-Park-events-transport-map",
-            "sizeInBytes": 692771,
-            "uniqueFileName": "327493_1763955212233_Moore-Park-events-transport-map.pdf"
-          },
-          {
-            "displayName": "ClearwayMap_MoorePark_LangRd",
-            "fileName": "ClearwayMap_MoorePark_LangRd.pdf",
-            "fileType": "PDF",
-            "linkName": "ClearwayMap_MoorePark_LangRd",
-            "sizeInBytes": 208542,
-            "uniqueFileName": "736132_1791333014195_ClearwayMap_MoorePark_LangRd.pdf"
-          }
-        ],
-        "isInitialReport": false,
-        "created": 1796603132000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Expect delays",
-        "adviceB": "Check signage",
-        "adviceC": "Use public transport",
-        "end": 1800099000000,
-        "hideEndDate": true,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1796793628906,
-        "otherAdvice": "<p><strong>Upcoming A-League games at Allianz Stadium, Moore Park:</strong></p><ul><li><a href=\"https://www.allianzstadium.com.au/events/n2026_27_a_league_men_mw9_sydney_fc_v_perth_glory\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>A-League Men Sydney FC v Perth Glory</strong></a><strong> on Friday 18 December. </strong>Kick off at 7.40pm, full time at 9.30pm</li><li><a href=\"https://www.allianzstadium.com.au/events/n2026_27_a_league_men_mw10_sydney_fc_v_macarthur_fc\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>A-League Men Sydney FC v Macarthur FC</strong></a><strong> on Monday 28 December</strong>. Kick off at 7pm, full time at 8.50pm</li><li><a href=\"https://www.allianzstadium.com.au/events/n2026_27_a_league_men_mw11__sydney_fc_v_brisbane_r\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>A-League Double Header Sydney FC v Brisbane Roar</strong></a><strong> on Saturday 2 January</strong>. Women&#39;s kick off at 4.50pm, men&#39;s kick off at 7.40pm, full time at 9.30pm</li><li><a href=\"https://www.allianzstadium.com.au/events/n2026_27_a_league_men_mw13_sydney_fc_v_newcastle_jets\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>A-League Double Header Sydney FC v Newcastle Jets</strong></a><strong> on Saturday 16 January.</strong> Women&#39;s kick off at 4.50pm, men&#39;s kick off at 7.40pm, full time at 9.30pm</li></ul><p>Traffic delays are expected on roads approaching Moore Park as fans make their way to the precinct during match days</p><p>Motorists should carpool and allow plenty of extra travel time on roads including the Eastern Distributor, Moore Park Rd, Cleveland St, Anzac Pde and Lang Rd.</p><p><strong>Changed traffic conditions:</strong></p><ul><li>Driver Avenue will be partially closed outside the stadium and will reopen once crowds have safely cleared the area. </li><li><strong>Special event clearways will be in place on roads in Moore Park and surrounding areas</strong> on sections of Albion Street, Cleveland Street, Fitzroy Street and Lang Road</li></ul><p>Clearways are strict no-parking zones for all vehicle types, and apply even to local residents and TfNSW Mobility Scheme Permit holders. Check signs carefully as vehicles left in clearways will be towed and a fee applies. If your vehicle is towed, you can search your vehicle registration at the <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/demerits-penalties-and-offences/offences/if-your-car-gets-towed\" rel=\"noopener noreferrer\" target=\"_blank\">Find My Car</a> website to find its new location, or alternatively call 132 701 to speak to an operator</p>",
-        "arrangementElements": [
-          {
-            "html": "<p>Clearways are <strong>strict</strong> no-parking zones and also apply to local residents and Mobility Scheme Permit holders. Check signs before parking as vehicles left in special event clearways will be towed and a towing fee applies. If your vehicle is towed, you can search your vehicle registration at the <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/demerits-penalties-and-offences/offences/if-your-car-gets-towed/what-to-do\" rel=\"noopener noreferrer\" target=\"_blank\">Find My Car</a> website to find its new location, or alternatively call 132 701 to speak to an operator. </p><p><strong>From 6am to 11pm</strong></p><ul><li>Cleveland Street between South Dowling Street and City Road (southern side) </li><li>Cleveland Street between Abercrombie Street and South Dowling Street (northern side) </li><li>Fitzroy Street between South Dowling Street and Bourke Street (northern side) (on Friday 18th &amp; Monday 28th December)</li></ul><p><strong>From 3pm to 11pm</strong></p><ul><li>Albion Street between Bourke Street and Flinders Street (both sides) </li><li>Fitzroy Street between South Dowling Street and Bourke Street (northern side) (on Saturday 2nd &amp; 16th January)</li><li>Lang Road between Anzac Parade and Errol Flynn Boulevard (northern side) </li></ul>",
-            "title": "Special Event Clearways",
-            "id": "959683"
-          }
-        ],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1797512400000,
-        "displayName": "A-League Men",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "Allianz Stadium",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "approaching",
-            "mainStreet": "Moore Park Road, Anzac Parade, Lang Road, Eastern Distributor",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "Moore Park",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 295491,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.2141951,
-          -33.8699607
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [
-          {
-            "linkText": "Carols in The Domain",
-            "linkURL": "https://www.botanicgardens.org.au/whats-on/salvation-armys-carols-domain"
-          }
-        ],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": false,
-        "isNewIncident": false,
-        "publicTransport": "<p>Buses replace trains between Central and Olympic Park on Saturday evening from 11pm. Visit <a href=\"https://transportnsw.info/events/2026/12/Carols-in-The-Domain\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
-        "impactingNetwork": true,
-        "subCategoryB": null,
-        "arrangementAttachments": [],
-        "isInitialReport": false,
-        "created": 1796603920000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Allow extra travel time",
-        "adviceB": "Use public transport",
-        "adviceC": "Check signage",
-        "end": 1797682500000,
-        "hideEndDate": true,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1796882121770,
-        "otherAdvice": "<p><strong>Carols in The Domain on Saturday 19 December from 1pm to 10pm. </strong></p><p>Heavy traffic and delays are expected within the Sydney CBD, including on Macquarie St, College St and William St, as large crowds travel to and from the annual Carols in The Domain event.</p><p><strong>The following road closures will be in place:</strong></p><ul><li><strong>From 7pm</strong>, Art Gallery Rd from Hospital Rd will be closed.</li><li><strong>From 8.45pm to 11pm</strong>, sections of College St, Hospital Rd, Hunter St, Macquarie St, Prince Albert Rd, St James Rd and St Mary&#39;s Rd will be closed for crowd safety as people leave the event.</li><li><strong>From 7.30pm to 10.30pm, College St will also be closed</strong> between St Mary&#39;s Rd and William St for the Christmas at the Cathedral event nearby. Southbound Lane 1 will be closed all day.</li></ul><p>Parking in the area is limited and expected to reach capacity early. A dedicated drop-off zone will be located on Hospital Rd at Art Gallery Rd.</p><p>Motorists should allow plenty of extra travel time and watch out for pedestrians in the area.</p>",
-        "arrangementElements": [
-          {
-            "html": "<p>Road closures affect both directions unless stated otherwise.</p><p><strong>FROM 7.30PM TO 10.30PM FOR CHRISTMAS AT THE CATHEDRAL</strong></p><ul><li>College St between St Mary&#39;s Rd and William St. Southbound Lane 1 will be closed all day.</li></ul><p><strong>FROM 7PM TO 11PM</strong></p><ul><li>Art Gallery Rd from Hospital Rd to Mrs Macquaries Rd </li></ul><p><strong>FROM 8.45PM TO 11PM</strong> </p><ul><li>St Mary’s Rd from Prince Albert Rd to Cathedral St </li><li>Prince Albert Rd from Macquarie St to Art Gallery Rd </li><li>Hospital Rd from Art Gallery Rd to Shakespeare Pl </li><li>Macquarie St from Bent St to Prince Albert Rd </li><li>Hunter St from Elizabeth St to Macquarie St </li><li>St James Rd from Elizabeth St to Macquarie St </li><li>College St from Park St to Prince Albert Rd </li></ul>",
-            "title": "Road Closures",
-            "id": "960255"
-          }
-        ],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1797598800000,
-        "displayName": "Carols in The Domain",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "The Domain",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "to",
-            "mainStreet": "Macquarie St, Prince Albert Rd, College St, Art Gallery Rd",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "Sydney CBD",
             "trafficVolume": ""
           }
         ],
@@ -3156,93 +2854,6 @@
             "region": "Sydney",
             "secondLocation": "",
             "suburb": "Cremorne Point",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 293902,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.2128237,
-          -33.8718524
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [
-          {
-            "linkText": "Christmas at the Cathedral",
-            "linkURL": "https://christmasatthecathedral.org.au/"
-          }
-        ],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": false,
-        "isNewIncident": false,
-        "publicTransport": "<p>Visit <a href=\"https://transportnsw.info/\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
-        "impactingNetwork": false,
-        "subCategoryB": null,
-        "arrangementAttachments": [
-          {
-            "displayName": "DEC26_ChristmasattheCathedral__RoadLaneClosuresMap",
-            "fileName": "DEC26_ChristmasattheCathedral__RoadLaneClosuresMap.pdf",
-            "fileType": "PDF",
-            "linkName": "DEC26_ChristmasattheCathedral__RoadLaneClosuresMap",
-            "sizeInBytes": 295161,
-            "uniqueFileName": "117317_1795725150443_DEC26_ChristmasattheCathedral__RoadLaneClosuresMap.pdf"
-          }
-        ],
-        "isInitialReport": false,
-        "created": 1795725348000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Allow extra travel time",
-        "adviceB": "Follow directions on site",
-        "adviceC": "Reduce your speed",
-        "end": 1798200000000,
-        "hideEndDate": false,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1797422403617,
-        "otherAdvice": "<p>Large crowds are expected to attend each night of Christmas at the Cathedral from Wednesday 16 to Friday 25 December. The event will be held in the forecourt of St Mary’s Cathedral and will run nightly from 5.30pm to 10.30pm, with the light show starting at 8.30pm.</p><p><strong>Road and lane closures will be in place outside the Cathedral on College St for crowd safety throughout the event: </strong></p><ul><li><strong>CLOSED until 7am Tuesday 29 December</strong>: Southbound Lane 1 on College St.</li><li><strong>From 7.30pm to 10.30pm nightly</strong>: Southbound Lane 2 closed on College St.</li><li><strong>From 7.30pm to 10.30pm nightly on Saturday 19, Sunday 20, Thursday 24 and Friday 25 December</strong>: College St closed between St Mary&#39;s Rd and William St in both directions.</li><li><strong>From 8.45pm Saturday 19 December, additional closures will be in place on surrounding roads as crowds leave the nearby Carols in The Domain event</strong>. Sections of Macquarie St, St James Rd, Hospital Rd, Hunter St, Prince Albert Rd and St Mary&#39;s Rd will close at direction of NSW Police.</li><li>Additional closures may be implemented at the direction of NSW Police.</li></ul><p>Motorists should allow extra travel time, and watch our for increased pedestrian activity on roads in the area.</p>",
-        "arrangementElements": [
-          {
-            "html": "<p>Road closures affect both directions unless stated otherwise.</p><p><strong>FROM 11PM WED 16 DEC TO 7AM TUE 29 DEC</strong></p><ul><li>Southbound Lane 1 closed on College St between St Mary&#39;s Rd and William St</li></ul><p><strong>FROM 7.30PM TO 10.30PM EVERY NIGHT</strong></p><ul><li>Southbound Lane 2 closed on College St between St Mary&#39;s Rd and William St</li></ul><p><strong>FROM 7.30PM TO 10.30PM NIGHTLY ON SAT 19, SUN 20, THUR 24 &amp; FRI 25 DEC</strong></p><ul><li>College St closed between St Mary&#39;s Rd and William St</li></ul><p><strong>CAROLS IN THE DOMAIN ROAD CLOSURES - SAT 19 DEC</strong></p><p><strong>FROM 7PM TO 11PM</strong></p><ul><li>Art Gallery Rd from Hospital Rd to Mrs Macquaries Rd </li></ul><p><strong>FROM 8.45PM TO 11PM</strong> </p><ul><li>St Mary’s Rd from Prince Albert Rd to Cathedral St </li><li>Prince Albert Rd from Macquarie St to Art Gallery Rd </li><li>Hospital Rd from Art Gallery Rd to Shakespeare Pl </li><li>Macquarie St from Bent St to Prince Albert Rd </li><li>Hunter St from Elizabeth St to Macquarie St </li><li>St James Rd from Elizabeth St to Macquarie St </li><li>College St from Park St to Prince Albert Rd </li></ul>",
-            "title": "Road and Lane Closures",
-            "id": "963743"
-          }
-        ],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1797339600000,
-        "displayName": "Christmas at the Cathedral",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "St Mary's Road",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "between",
-            "mainStreet": "College Street",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "William Street",
-            "suburb": "Sydney",
             "trafficVolume": ""
           }
         ],
@@ -4387,6 +3998,395 @@
             "region": "Sydney",
             "secondLocation": "",
             "suburb": "Darling Harbour",
+            "trafficVolume": ""
+          }
+        ],
+        "isLocalRoad": "State road",
+        "CategoryIcon": "PublicEvent"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 296552,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.223285,
+          -33.889348
+        ],
+        "collections": []
+      },
+      "properties": {
+        "webLinks": [],
+        "headline": "",
+        "periods": [],
+        "speedLimit": -1,
+        "weblinkUrl": null,
+        "expectedDelay": -1,
+        "ended": false,
+        "isNewIncident": false,
+        "publicTransport": "<p>Travel on public transport is included in your ticket. Visit <a href=\"https://transportnsw.info/events\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
+        "impactingNetwork": false,
+        "subCategoryB": null,
+        "arrangementAttachments": [
+          {
+            "displayName": "Moore-Park-events-transport-map",
+            "fileName": "Moore-Park-events-transport-map.pdf",
+            "fileType": "PDF",
+            "linkName": "Moore-Park-events-transport-map",
+            "sizeInBytes": 692771,
+            "uniqueFileName": "327493_1763955212233_Moore-Park-events-transport-map.pdf"
+          },
+          {
+            "displayName": "ClearwayMap_MoorePark_LangRd",
+            "fileName": "ClearwayMap_MoorePark_LangRd.pdf",
+            "fileType": "PDF",
+            "linkName": "ClearwayMap_MoorePark_LangRd",
+            "sizeInBytes": 208542,
+            "uniqueFileName": "736132_1791333014195_ClearwayMap_MoorePark_LangRd.pdf"
+          }
+        ],
+        "isInitialReport": false,
+        "created": 1796603132000,
+        "isMajor": false,
+        "name": null,
+        "subCategoryA": "null",
+        "adviceA": "Expect delays",
+        "adviceB": "Check signage",
+        "adviceC": "Use public transport",
+        "end": 1800099000000,
+        "hideEndDate": true,
+        "incidentKind": "Planned",
+        "mainCategory": "SPECIAL EVENT",
+        "lastUpdated": 1797602403223,
+        "otherAdvice": "<p><strong>Upcoming A-League games at Allianz Stadium, Moore Park:</strong></p><ul><li><a href=\"https://www.allianzstadium.com.au/events/n2026_27_a_league_men_mw10_sydney_fc_v_macarthur_fc\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>A-League Men Sydney FC v Macarthur FC</strong></a><strong> on Monday 28 December</strong>. Kick off at 7pm, full time at 8.50pm</li><li><a href=\"https://www.allianzstadium.com.au/events/n2026_27_a_league_men_mw11__sydney_fc_v_brisbane_r\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>A-League Double Header Sydney FC v Brisbane Roar</strong></a><strong> on Saturday 2 January</strong>. Women&#39;s kick off at 4.50pm, men&#39;s kick off at 7.40pm, full time at 9.30pm</li><li><a href=\"https://www.allianzstadium.com.au/events/n2026_27_a_league_men_mw13_sydney_fc_v_newcastle_jets\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>A-League Double Header Sydney FC v Newcastle Jets</strong></a><strong> on Saturday 16 January.</strong> Women&#39;s kick off at 4.50pm, men&#39;s kick off at 7.40pm, full time at 9.30pm</li></ul><p>Traffic delays are expected on roads approaching Moore Park as fans make their way to the precinct during match days</p><p>Motorists should carpool and allow plenty of extra travel time on roads including the Eastern Distributor, Moore Park Rd, Cleveland St, Anzac Pde and Lang Rd.</p><p><strong>Changed traffic conditions:</strong></p><ul><li>Driver Avenue will be partially closed outside the stadium and will reopen once crowds have safely cleared the area. </li><li><strong>Special event clearways will be in place on roads in Moore Park and surrounding areas</strong> on sections of Albion Street, Cleveland Street, Fitzroy Street and Lang Road</li></ul><p>Clearways are strict no-parking zones for all vehicle types, and apply even to local residents and TfNSW Mobility Scheme Permit holders. Check signs carefully as vehicles left in clearways will be towed and a fee applies. If your vehicle is towed, you can search your vehicle registration at the <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/demerits-penalties-and-offences/offences/if-your-car-gets-towed\" rel=\"noopener noreferrer\" target=\"_blank\">Find My Car</a> website to find its new location, or alternatively call 132 701 to speak to an operator</p>",
+        "arrangementElements": [
+          {
+            "html": "<p>Clearways are <strong>strict</strong> no-parking zones and also apply to local residents and Mobility Scheme Permit holders. Check signs before parking as vehicles left in special event clearways will be towed and a towing fee applies. If your vehicle is towed, you can search your vehicle registration at the <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/demerits-penalties-and-offences/offences/if-your-car-gets-towed/what-to-do\" rel=\"noopener noreferrer\" target=\"_blank\">Find My Car</a> website to find its new location, or alternatively call 132 701 to speak to an operator. </p><p><strong>From 6am to 11pm</strong></p><ul><li>Cleveland Street between South Dowling Street and City Road (southern side) </li><li>Cleveland Street between Abercrombie Street and South Dowling Street (northern side) </li><li>Fitzroy Street between South Dowling Street and Bourke Street (northern side) (on Friday 18th &amp; Monday 28th December)</li></ul><p><strong>From 3pm to 11pm</strong></p><ul><li>Albion Street between Bourke Street and Flinders Street (both sides) </li><li>Fitzroy Street between South Dowling Street and Bourke Street (northern side) (on Saturday 2nd &amp; 16th January)</li><li>Lang Road between Anzac Parade and Errol Flynn Boulevard (northern side) </li></ul>",
+            "title": "Special Event Clearways",
+            "id": "965613"
+          }
+        ],
+        "diversions": "",
+        "additionalInfo": [],
+        "weblinkName": null,
+        "attendingGroups": null,
+        "encodedPolylines": [],
+        "duration": null,
+        "start": 1797512400000,
+        "displayName": "A-League Men",
+        "roads": [
+          {
+            "conditionTendency": "",
+            "crossStreet": "Allianz Stadium",
+            "delay": "",
+            "impactedLanes": [],
+            "locationQualifier": "approaching",
+            "mainStreet": "Moore Park Road, Anzac Parade, Lang Road, Eastern Distributor",
+            "quadrant": "",
+            "queueLength": 0,
+            "region": "Sydney",
+            "secondLocation": "",
+            "suburb": "Moore Park",
+            "trafficVolume": ""
+          }
+        ],
+        "isLocalRoad": "State road",
+        "CategoryIcon": "PublicEvent"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 296555,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2266553,
+          -33.9045443
+        ],
+        "collections": []
+      },
+      "properties": {
+        "webLinks": [],
+        "headline": "",
+        "periods": [],
+        "speedLimit": -1,
+        "weblinkUrl": null,
+        "expectedDelay": -1,
+        "ended": true,
+        "isNewIncident": false,
+        "publicTransport": "<p>Visit <a href=\"https://transportnsw.info/events/2026/12/royal-randwick-race-day\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip</p>",
+        "impactingNetwork": false,
+        "subCategoryB": null,
+        "arrangementAttachments": [],
+        "isInitialReport": false,
+        "created": 1796603163000,
+        "isMajor": false,
+        "name": null,
+        "subCategoryA": "null",
+        "adviceA": "Allow extra travel time",
+        "adviceB": "Use public transport",
+        "adviceC": " ",
+        "end": 1797667200000,
+        "hideEndDate": true,
+        "incidentKind": "Planned",
+        "mainCategory": "SPECIAL EVENT",
+        "lastUpdated": 1797667268506,
+        "otherAdvice": "<p><strong>Royal Randwick Race Day at Royal Randwick Racecourse</strong>. First race from 12.35pm, last race from 6pm.</p><p>Traffic will be heavier than usual on Anzac Pde, Doncaster Ave, High St, Alison Rd and Darley Rd as crowds travel to and from the event.</p><p>Motorists should allow extra travel time and be aware of increased pedestrian activity on local roads.</p>",
+        "arrangementElements": [],
+        "diversions": "",
+        "additionalInfo": [],
+        "weblinkName": null,
+        "attendingGroups": null,
+        "encodedPolylines": [],
+        "duration": null,
+        "start": 1797598800000,
+        "displayName": "Race Day",
+        "roads": [
+          {
+            "conditionTendency": "",
+            "crossStreet": "Royal Randwick Racecourse",
+            "delay": "",
+            "impactedLanes": [],
+            "locationQualifier": "approaching",
+            "mainStreet": "Anzac Parade, Alison Road, High Street",
+            "quadrant": "",
+            "queueLength": 0,
+            "region": "Sydney",
+            "secondLocation": "",
+            "suburb": "Randwick",
+            "trafficVolume": ""
+          }
+        ],
+        "isLocalRoad": "State road",
+        "CategoryIcon": "PublicEvent"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 296556,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.3393393,
+          -33.4273378
+        ],
+        "collections": []
+      },
+      "properties": {
+        "webLinks": [],
+        "headline": "",
+        "periods": [],
+        "speedLimit": -1,
+        "weblinkUrl": null,
+        "expectedDelay": -1,
+        "ended": true,
+        "isNewIncident": false,
+        "publicTransport": "<p>Visit <a href=\"https://transportnsw.info/events/2026/12/carols-in-stadium\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
+        "impactingNetwork": false,
+        "subCategoryB": null,
+        "arrangementAttachments": [],
+        "isInitialReport": false,
+        "created": 1796603274000,
+        "isMajor": false,
+        "name": null,
+        "subCategoryA": "null",
+        "adviceA": "Allow extra travel time",
+        "adviceB": "Exercise caution",
+        "adviceC": " ",
+        "end": 1797678900000,
+        "hideEndDate": true,
+        "incidentKind": "Planned",
+        "mainCategory": "SPECIAL EVENT",
+        "lastUpdated": 1797678906047,
+        "otherAdvice": "<p><strong>Carols in the Stadium at polytec Stadium in Gosford</strong>. Carols start from 6pm and finishes at 9pm</p><p>Traffic will be heavier than usual on roads approaching the stadium as attendees travel to and from the stadium. Allow extra travel time and use local parking. </p><p>Dane Drive will be closed from 3.30pm between the Central Coast Highway and Donnison Street and will reopen once crowds have cleared the area</p>",
+        "arrangementElements": [],
+        "diversions": "",
+        "additionalInfo": [],
+        "weblinkName": null,
+        "attendingGroups": null,
+        "encodedPolylines": [],
+        "duration": null,
+        "start": 1797598800000,
+        "displayName": "Carols",
+        "roads": [
+          {
+            "conditionTendency": "",
+            "crossStreet": "Central Coast Highway",
+            "delay": "",
+            "impactedLanes": [],
+            "locationQualifier": "between",
+            "mainStreet": "Dane Drive",
+            "quadrant": "",
+            "queueLength": 0,
+            "region": "Central Coast",
+            "secondLocation": "Donnison Street",
+            "suburb": "Gosford",
+            "trafficVolume": ""
+          }
+        ],
+        "isLocalRoad": "State road",
+        "CategoryIcon": "PublicEvent"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 293902,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2128237,
+          -33.8718524
+        ],
+        "collections": []
+      },
+      "properties": {
+        "webLinks": [
+          {
+            "linkText": "Christmas at the Cathedral",
+            "linkURL": "https://christmasatthecathedral.org.au/"
+          }
+        ],
+        "headline": "",
+        "periods": [],
+        "speedLimit": -1,
+        "weblinkUrl": null,
+        "expectedDelay": -1,
+        "ended": false,
+        "isNewIncident": false,
+        "publicTransport": "<p>Visit <a href=\"https://transportnsw.info/\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
+        "impactingNetwork": false,
+        "subCategoryB": null,
+        "arrangementAttachments": [
+          {
+            "displayName": "DEC26_ChristmasattheCathedral__RoadLaneClosuresMap",
+            "fileName": "DEC26_ChristmasattheCathedral__RoadLaneClosuresMap.pdf",
+            "fileType": "PDF",
+            "linkName": "DEC26_ChristmasattheCathedral__RoadLaneClosuresMap",
+            "sizeInBytes": 295161,
+            "uniqueFileName": "117317_1795725150443_DEC26_ChristmasattheCathedral__RoadLaneClosuresMap.pdf"
+          }
+        ],
+        "isInitialReport": false,
+        "created": 1795725348000,
+        "isMajor": false,
+        "name": null,
+        "subCategoryA": "null",
+        "adviceA": "Allow extra travel time",
+        "adviceB": "Follow directions on site",
+        "adviceC": "Reduce your speed",
+        "end": 1798200000000,
+        "hideEndDate": false,
+        "incidentKind": "Planned",
+        "mainCategory": "SPECIAL EVENT",
+        "lastUpdated": 1797679802571,
+        "otherAdvice": "<p>Large crowds are expected to attend each night of Christmas at the Cathedral from Wednesday 16 to Friday 25 December. The event will be held in the forecourt of St Mary’s Cathedral and will run nightly from 5.30pm to 10.30pm, with the light show starting at 8.30pm.</p><p><strong>Road and lane closures will be in place outside the Cathedral on College St for crowd safety throughout the event: </strong></p><ul><li><strong>CLOSED until 7am Tuesday 29 December</strong>: Southbound Lane 1 closed on College St.</li><li><strong>From 7.30pm to 10.30pm nightly</strong>: Southbound Lane 2 closed on College St.</li><li><strong>From 7.30pm to 10.30pm nightly on Saturday 19, Sunday 20, Thursday 24 and Friday 25 December</strong>: College St closed between St Mary&#39;s Rd and William St in both directions.</li><li><strong>Additional closures remain in place on surrounding roads while crowds leave the nearby Carols in The Domain event</strong>, including on sections of Macquarie St, St James Rd, Hospital Rd, Hunter St, Prince Albert Rd and St Mary&#39;s Rd.</li><li>Additional closures may be implemented at the direction of NSW Police.</li></ul><p>Motorists should allow extra travel time, and watch our for increased pedestrian activity on roads in the area.</p>",
+        "arrangementElements": [
+          {
+            "html": "<p>Road closures affect both directions unless stated otherwise.</p><p><strong>FROM 11PM WED 16 DEC TO 7AM TUE 29 DEC</strong></p><ul><li>Southbound Lane 1 closed on College St between St Mary&#39;s Rd and William St</li></ul><p><strong>FROM 7.30PM TO 10.30PM EVERY NIGHT</strong></p><ul><li>Southbound Lane 2 closed on College St between St Mary&#39;s Rd and William St</li></ul><p><strong>FROM 7.30PM TO 10.30PM NIGHTLY ON SAT 19, SUN 20, THUR 24 &amp; FRI 25 DEC</strong></p><ul><li>College St closed between St Mary&#39;s Rd and William St</li></ul><p><strong>CAROLS IN THE DOMAIN ROAD CLOSURES - SAT 19 DEC</strong></p><p><strong>FROM 7PM TO 11PM</strong></p><ul><li>Art Gallery Rd from Hospital Rd to Mrs Macquaries Rd </li></ul><p><strong>FROM 8.45PM TO 11PM</strong> </p><ul><li>St Mary’s Rd from Prince Albert Rd to Cathedral St </li><li>Prince Albert Rd from Macquarie St to Art Gallery Rd </li><li>Hospital Rd from Art Gallery Rd to Shakespeare Pl </li><li>Macquarie St from Bent St to Prince Albert Rd </li><li>Hunter St from Elizabeth St to Macquarie St </li><li>St James Rd from Elizabeth St to Macquarie St </li><li>College St from Park St to Prince Albert Rd </li></ul>",
+            "title": "Road and Lane Closures",
+            "id": "965911"
+          }
+        ],
+        "diversions": "",
+        "additionalInfo": [],
+        "weblinkName": null,
+        "attendingGroups": null,
+        "encodedPolylines": [],
+        "duration": null,
+        "start": 1797339600000,
+        "displayName": "Christmas at the Cathedral",
+        "roads": [
+          {
+            "conditionTendency": "",
+            "crossStreet": "St Mary's Road",
+            "delay": "",
+            "impactedLanes": [],
+            "locationQualifier": "between",
+            "mainStreet": "College Street",
+            "quadrant": "",
+            "queueLength": 0,
+            "region": "Sydney",
+            "secondLocation": "William Street",
+            "suburb": "Sydney",
+            "trafficVolume": ""
+          }
+        ],
+        "isLocalRoad": "State road",
+        "CategoryIcon": "PublicEvent"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 295491,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2141951,
+          -33.8699607
+        ],
+        "collections": []
+      },
+      "properties": {
+        "webLinks": [
+          {
+            "linkText": "Carols in The Domain",
+            "linkURL": "https://www.botanicgardens.org.au/whats-on/salvation-armys-carols-domain"
+          }
+        ],
+        "headline": "",
+        "periods": [],
+        "speedLimit": -1,
+        "weblinkUrl": null,
+        "expectedDelay": -1,
+        "ended": true,
+        "isNewIncident": false,
+        "publicTransport": "<p>Buses replace trains between Central and Olympic Park on Saturday evening from 11pm. Visit <a href=\"https://transportnsw.info/events/2026/12/Carols-in-The-Domain\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
+        "impactingNetwork": true,
+        "subCategoryB": null,
+        "arrangementAttachments": [],
+        "isInitialReport": false,
+        "created": 1796603920000,
+        "isMajor": false,
+        "name": null,
+        "subCategoryA": "null",
+        "adviceA": "Allow extra travel time",
+        "adviceB": "Use public transport",
+        "adviceC": "Check signage",
+        "end": 1797682500000,
+        "hideEndDate": true,
+        "incidentKind": "Planned",
+        "mainCategory": "SPECIAL EVENT",
+        "lastUpdated": 1797682545991,
+        "otherAdvice": "<p><strong>Carols in The Domain on Saturday 19 December from 1pm to 10pm. </strong></p><p>Heavy traffic and delays are expected within the Sydney CBD, including on Macquarie St, College St and William St, as large crowds travel to and from the annual Carols in The Domain event.</p><p><strong>The following road closures will be in place:</strong></p><ul><li><strong>From 7pm</strong>, Art Gallery Rd from Hospital Rd will be closed.</li><li><strong>From 8.45pm to 11pm</strong>, sections of College St, Hospital Rd, Hunter St, Macquarie St, Prince Albert Rd, St James Rd and St Mary&#39;s Rd will be closed for crowd safety as people leave the event.</li><li><strong>From 7.30pm to 10.30pm, College St will also be closed</strong> between St Mary&#39;s Rd and William St for the Christmas at the Cathedral event nearby. Southbound Lane 1 will be closed all day.</li></ul><p>Parking in the area is limited and expected to reach capacity early. A dedicated drop-off zone will be located on Hospital Rd at Art Gallery Rd.</p><p>Motorists should allow plenty of extra travel time and watch out for pedestrians in the area.</p>",
+        "arrangementElements": [
+          {
+            "html": "<p>Road closures affect both directions unless stated otherwise.</p><p><strong>FROM 7.30PM TO 10.30PM FOR CHRISTMAS AT THE CATHEDRAL</strong></p><ul><li>College St between St Mary&#39;s Rd and William St. Southbound Lane 1 will be closed all day.</li></ul><p><strong>FROM 7PM TO 11PM</strong></p><ul><li>Art Gallery Rd from Hospital Rd to Mrs Macquaries Rd </li></ul><p><strong>FROM 8.45PM TO 11PM</strong> </p><ul><li>St Mary’s Rd from Prince Albert Rd to Cathedral St </li><li>Prince Albert Rd from Macquarie St to Art Gallery Rd </li><li>Hospital Rd from Art Gallery Rd to Shakespeare Pl </li><li>Macquarie St from Bent St to Prince Albert Rd </li><li>Hunter St from Elizabeth St to Macquarie St </li><li>St James Rd from Elizabeth St to Macquarie St </li><li>College St from Park St to Prince Albert Rd </li></ul>",
+            "title": "Road Closures",
+            "id": "965923"
+          }
+        ],
+        "diversions": "",
+        "additionalInfo": [],
+        "weblinkName": null,
+        "attendingGroups": null,
+        "encodedPolylines": [],
+        "duration": null,
+        "start": 1797598800000,
+        "displayName": "Carols in The Domain",
+        "roads": [
+          {
+            "conditionTendency": "",
+            "crossStreet": "The Domain",
+            "delay": "",
+            "impactedLanes": [],
+            "locationQualifier": "to",
+            "mainStreet": "Macquarie St, Prince Albert Rd, College St, Art Gallery Rd",
+            "quadrant": "",
+            "queueLength": 0,
+            "region": "Sydney",
+            "secondLocation": "",
+            "suburb": "Sydney CBD",
             "trafficVolume": ""
           }
         ],
