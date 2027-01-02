@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "lastPublished": 1798815662000,
+  "lastPublished": 1798897832000,
   "layerName": "MajorEvent",
   "rights": {
     "copyright": "Transport for NSW",
@@ -157,73 +157,6 @@
             "region": "Sydney",
             "secondLocation": "",
             "suburb": "Leumeah",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 297442,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.2257157,
-          -33.908181
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": false,
-        "isNewIncident": true,
-        "publicTransport": "<p>Visit <a href=\"https://transportnsw.info/events/2027/01/royal-randwick-race-day\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip</p>",
-        "impactingNetwork": false,
-        "subCategoryB": null,
-        "arrangementAttachments": [],
-        "isInitialReport": false,
-        "created": 1797471348000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Allow extra travel time",
-        "adviceB": "Use public transport",
-        "adviceC": " ",
-        "end": 1798876800000,
-        "hideEndDate": true,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1797471348767,
-        "otherAdvice": "<p><strong>Royal Randwick Race Day at Royal Randwick Racecourse</strong>. First race from 12.35pm, last race from 6pm.</p><p>Traffic will be heavier than usual on Anzac Pde, Doncaster Ave, High St, Alison Rd and Darley Rd as crowds travel to and from the event.</p><p>Motorists should allow extra travel time and be aware of increased pedestrian activity on local roads.</p>",
-        "arrangementElements": [],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1798808400000,
-        "displayName": "Race Day",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "Royal Randwick Racecourse",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "approaching",
-            "mainStreet": "Anzac Parade, Alison Road, High Street",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "Randwick",
             "trafficVolume": ""
           }
         ],
@@ -1035,73 +968,6 @@
     },
     {
       "type": "Feature",
-      "id": 296558,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.069254,
-          -33.8436627
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": false,
-        "isNewIncident": false,
-        "publicTransport": "<p>Trackwork on match days may affect your journey. Visit <a href=\"https://transportnsw.info/events\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
-        "impactingNetwork": false,
-        "subCategoryB": null,
-        "arrangementAttachments": [],
-        "isInitialReport": false,
-        "created": 1796603243000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Use public transport",
-        "adviceB": "Allow extra travel time",
-        "adviceC": " ",
-        "end": 1798884000000,
-        "hideEndDate": true,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1798380909873,
-        "otherAdvice": "<p><a href=\"https://www.sydneyshowground.com.au/whats-on/sydney-thunder-vs-perth-scorchers/\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>Sydney Thunder v Perth Scorchers</strong></a> <strong>on Saturday 2 January at ENGIE Stadium</strong>. Start of play at 7.15pm and end of play at 10.30pm (approx).</p><p>Olympic Park will be very busy with thousands of people attending the match alongside other events in the park.</p><p>Motorists should car pool with their group and allow plenty of extra travel time on the M4, Parramatta Rd, Homebush Bay Drive, Silverwater Rd, Centenary Dr and Concord Rd. </p><p>Parking is in high demand so <a href=\"https://www.sydneyolympicpark.nsw.gov.au/parking\" rel=\"noopener noreferrer\" target=\"_blank\">pre-book your parking online</a> ahead of time to secure a space – available until 11:59pm the night before the event unless sold out prior. </p><p>To get to your carpark and avoid the heavy traffic congestion expected at the Homebush Bay Drive roundabout, use Silverwater Road, Holker Street and Hill Road.</p><p>Sydney Olympic Park Authority may close local roads in the precinct to ensure pedestrian safety during the event. View the <a href=\"https://www.sydneyolympicpark.nsw.gov.au/map\" rel=\"noopener noreferrer\" target=\"_blank\">interactive map</a> for closure details</p>",
-        "arrangementElements": [],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1797598800000,
-        "displayName": "BBL",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "ENGIE Stadium",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "approaching",
-            "mainStreet": "M4 Motorway, Homebush Bay Drive, Parramatta Road, Centenary Drive",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "Sydney Olympic Park",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 297610.0,
       "geometry": {
         "type": "Point",
@@ -1237,78 +1103,6 @@
             "region": "South Coast",
             "secondLocation": "",
             "suburb": "Pheasants Nest",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 297312,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.1179495,
-          -33.7031541
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [
-          {
-            "linkText": "Holiday and Journey Planning",
-            "linkURL": "https://www.nsw.gov.au/driving-boating-and-transport/plan-your-trip/holiday-driving/holiday-and-journey-planning"
-          }
-        ],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": false,
-        "isNewIncident": false,
-        "publicTransport": "",
-        "impactingNetwork": false,
-        "subCategoryB": null,
-        "arrangementAttachments": [],
-        "isInitialReport": false,
-        "created": 1797221372000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Plan your journey",
-        "adviceB": "Allow extra travel time",
-        "adviceC": " ",
-        "end": 1801399500000,
-        "hideEndDate": true,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1798434016929,
-        "otherAdvice": "<p>High volumes of holiday traffic are expected from Wahroonga to Calga on the M1 Pacific Motorway during peak holiday travel periods.</p><p>For details about known holiday traffic pinch points, see the NSW Holiday and Journey planning <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/plan-your-trip/holiday-driving/holiday-and-journey-planning\" rel=\"noopener noreferrer\" target=\"_blank\">website</a>.</p>",
-        "arrangementElements": [],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1797512400000,
-        "displayName": "HOLIDAY TRAFFIC EXPECTED",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "-",
-            "mainStreet": "M1 Pacific Motorway",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "Wahroonga to Calga",
             "trafficVolume": ""
           }
         ],
@@ -1555,362 +1349,6 @@
     },
     {
       "type": "Feature",
-      "id": 296013,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.2212111,
-          -33.8402787
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [
-          {
-            "linkText": "North Sydney Council - New Year's Eve 2026",
-            "linkURL": "https://www.northsydney.nsw.gov.au/nye"
-          },
-          {
-            "linkText": "NYE 2026 TfNSW Interactive Road Closure and Clearway map",
-            "linkURL": "https://experience.arcgis.com/experience/9b52f1476e524383b6d95bf7cfa34d95"
-          }
-        ],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": true,
-        "isNewIncident": false,
-        "publicTransport": "<p>Buses are diverting and not running down to Kurraba Point. Ferries have stopped operating across the harbour - limited ferries resume after midnight fireworks. Visit <a href=\"https://transportnsw.info/sydney-nye\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
-        "impactingNetwork": true,
-        "subCategoryB": null,
-        "arrangementAttachments": [
-          {
-            "displayName": "NYE26_NorthSydney_RoadClosureClearwayMap",
-            "fileName": "NYE26_NorthSydney_RoadClosureClearwayMap.pdf",
-            "fileType": "PDF",
-            "linkName": "NYE26_NorthSydney_RoadClosureClearwayMap",
-            "sizeInBytes": 1313925,
-            "uniqueFileName": "141043_1795754216171_NYE26_NorthSydney_RoadClosureClearwayMap.pdf"
-          }
-        ],
-        "isInitialReport": false,
-        "created": 1795754298000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Check signage",
-        "adviceB": "Use public transport",
-        "adviceC": " ",
-        "end": 1798732800000,
-        "hideEndDate": false,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1798732802132,
-        "otherAdvice": "<p>Road closures and restricted access arrangements are in place as crowds gather to celebrate New Year&#39;s Eve (NYE) in Kurraba Point.</p><p><strong>*CLOSED* From 5pm NYE to 3am 1 Jan. Access will be maintained by traffic control for residents only until 8pm. After 8pm no vehicle access permitted.</strong></p><ul><li>Kurraba Rd from Wycombe Rd,</li><li>Wallaringa Ave from Lower Wycombe Rd</li><li>Shellcove Rd from Harriette St</li></ul><p><strong>Special event clearways are in effect on nearby major roads including Falcon St and Military Rd between Crows Nest and Mosman from 3pm to 3am.</strong></p><p>Clearways are strict no-parking zones for all vehicle types, and apply even to local residents and TfNSW Mobility Scheme Permit holders. Check signs carefully as vehicles left in signposted clearways will be towed and a fee applies. If your vehicle is towed, you can search your vehicle registration at the <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/demerits-penalties-and-offences/offences/if-your-car-gets-towed/what-to-do\" rel=\"noopener noreferrer\" target=\"_blank\">Find My Car</a> website to find its new location, or alternatively call 132 701 to speak to an operator.</p>",
-        "arrangementElements": [],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1798635600000,
-        "displayName": "New Year's Eve",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "Kurraba Point wharf",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "approaching",
-            "mainStreet": "Kurraba Road, Wallaringa Avenue",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "Kurraba Point",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 296690.0,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.2119155,
-          -33.8492021
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [
-          {
-            "linkText": "North Sydney Council - New Year's Eve 2026",
-            "linkURL": "https://www.northsydney.nsw.gov.au/nye"
-          },
-          {
-            "linkText": "NYE 2026 TfNSW Interactive Road Closure and Clearway map",
-            "linkURL": "https://experience.arcgis.com/experience/9b52f1476e524383b6d95bf7cfa34d95"
-          }
-        ],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": true,
-        "isNewIncident": false,
-        "publicTransport": "<p>Buses that usually run to Blue St North Sydney are using stops on Berry St and Miller St near McLaren St. McMahons Point wharf and Milsons Point wharf are closed. Limited ferries will resume after the midnight fireworks. Visit <a href=\"https://transportnsw.info/sydney-nye\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
-        "impactingNetwork": true,
-        "subCategoryB": null,
-        "arrangementAttachments": [
-          {
-            "displayName": "NYE26_NorthSydney_RoadClosureClearwayMap",
-            "fileName": "NYE26_NorthSydney_RoadClosureClearwayMap.pdf",
-            "fileType": "PDF",
-            "linkName": "NYE26_NorthSydney_RoadClosureClearwayMap",
-            "sizeInBytes": 1313673,
-            "uniqueFileName": "762978_1797804958427_NYE26_NorthSydney_RoadClosureClearwayMap.pdf"
-          }
-        ],
-        "isInitialReport": false,
-        "created": 1796262387000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Check signage",
-        "adviceB": "Use public transport",
-        "adviceC": "Allow extra travel time",
-        "end": 1798732800000,
-        "hideEndDate": false,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1798732802546,
-        "otherAdvice": "<p><strong>With major road closures and parking restrictions in place this New Year&#39;s Eve attendees should leave the car at home and catch public transport instead.</strong></p><p>Roads have begun closing approaching harbourfront vantage points. Major closures across Milsons Point, Kirribilli and Lavender Bay will be in place from 5pm. Roads will reopen by 3am on 1 January.</p><p><strong>Key road closure timings:</strong></p><ul><li><strong>*CLOSED* 7pm 30 December to 3am 1 January:</strong> roads around harbourfront vantage points in Milsons Point, Kirribilli and McMahons Point will close including sections of Blues Point Road, Lavender Crescent, Kirribilli Avenue, Olympic Drive, Broughton and Pitt streets, Railway and Henry Lawson avenues. </li><li><strong>*CLOSED* 8pm 30 December to 3am 1 January</strong>: a section of Alfred St South at Milsons Point will close.</li><li><strong>*CLOSED* 10pm 30 December to 3am 1 January: </strong>Balls Head Road at Waverton.</li><li><strong>*CLOSED* 8am 31 December to 3am 1 January:</strong> section of Blues Point Rd at McMahons Pt and nearby local roads, Burton St tunnel and Paul St at Milsons Point, and Harbourview Cres at Lavender Bay. </li><li><strong>*CLOSED* 3pm 31 December to 4am 1 January:</strong> Blue St at North Sydney station until 4am and Ennis Road from Broughton St at Milsons Point station will close until 3am. </li><li><strong>*CLOSED* 5pm 31 December to 3am 1 January:</strong> more major roads in North Sydney, McMahons Point, Milsons Point and Waverton including sections of Miller Street, Blues Point Road, Lavender and Union streets, Fitzroy St, Pacific Highway southbound, Alfred Street south, Walker and Denison streets and surrounding local roads.</li><li>From 5pm, access to Kirribilli and Milsons Point is via Falcon St/Military Road only due to the closure of Pacific Highway southbound.</li><li><strong>*CLOSED* 6pm 31 December to 3am 1 January: </strong>local roads west of Blues Point Rd in McMahons Point will close.</li><li><strong>*CLOSED* 8pm 31 December to 3am 1 January:</strong> Pacific Highway northbound off ramp to North Sydney from Sydney Harbour Bridge. Use the Miller Street or Military Road off ramps instead for access to North Sydney. </li><li><strong>11pm 31 December to 1.30am 1 January:</strong> Sydney Harbour Bridge closed in both directions and Western Distributor fully closed between Pyrmont and the city. Roads in city centre west also closed including Sussex and Kent streets, and all roads around King Street Wharf/Barangaroo. </li></ul><p><strong>Special event clearways are in effect on various roads in Kirribilli, Lavender Bay, McMahons Point, Milsons Point and North Sydney until 3am NYD. </strong></p><p>Clearways are strict no-parking zones for all vehicle types, and apply even to local residents and TfNSW Mobility Scheme Permit holders. Check signs carefully as vehicles left in signposted clearways will be towed and a fee applies. If your vehicle is towed, you can search your vehicle registration at the <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/demerits-penalties-and-offences/offences/if-your-car-gets-towed/what-to-do\" rel=\"noopener noreferrer\" target=\"_blank\">Find My Car</a> website to find its new location, or alternatively call 132 701 to speak to an operator.</p>",
-        "arrangementElements": [],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1798635600000,
-        "displayName": "New Year's Eve",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "at",
-            "mainStreet": "Blues Point Road, Miller St, Lavender St, Pacific Hwy",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "North Sydney, McMahons Point, Milsons Point, Kirribilli",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 296019,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.2262696,
-          -33.8370154
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [
-          {
-            "linkText": "North Sydney Council - New Year's Eve 2026",
-            "linkURL": "https://www.northsydney.nsw.gov.au/nye"
-          },
-          {
-            "linkText": "NYE 2026 TfNSW Interactive Road Closure and Clearway map",
-            "linkURL": "https://experience.arcgis.com/experience/9b52f1476e524383b6d95bf7cfa34d95"
-          }
-        ],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": true,
-        "isNewIncident": false,
-        "publicTransport": "<p>Route 225 buses are not running between Bannerman St and Cremorne Wharf from 9am on NYE. A community local shuttle bus will operate from 9am to 4pm for local residents and those with accessibility needs. Visit <a href=\"https://transportnsw.info/sydney-nye\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
-        "impactingNetwork": false,
-        "subCategoryB": null,
-        "arrangementAttachments": [
-          {
-            "displayName": "NYE26_NorthSydney_RoadClosureClearwayMap",
-            "fileName": "NYE26_NorthSydney_RoadClosureClearwayMap.pdf",
-            "fileType": "PDF",
-            "linkName": "NYE26_NorthSydney_RoadClosureClearwayMap",
-            "sizeInBytes": 1313925,
-            "uniqueFileName": "993728_1795755111829_NYE26_NorthSydney_RoadClosureClearwayMap.pdf"
-          }
-        ],
-        "isInitialReport": false,
-        "created": 1795756232000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Check signage",
-        "adviceB": "Use public transport",
-        "adviceC": " ",
-        "end": 1798732800000,
-        "hideEndDate": false,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1798732802225,
-        "otherAdvice": "<p>Road closures and restricted access arrangements are in place as crowds gather to celebrate New Year&#39;s Eve (NYE) in Cremorne Point.</p><p>Cremorne Point and Reserve is a managed viewing area this year, opening from 1pm on NYE.</p><p><strong>Road closures:</strong></p><ul><li><strong>*CLOSED* From 9am NYE to 4am 1 Jan: </strong>Murdoch St at Bannerman St, and Milson Rd/Cremorne Rd at Cremorne Reserve. Residents, rideshare and taxis will be permitted through the closure on Murdoch St until 5pm.</li><li><strong>*CLOSED* From 5pm NYE to 3am 1 Jan: </strong>additional roads into Cremorne Point will close include Iredale Ave and all locals roads in the area.</li></ul><p><strong>Special event clearways are in effect on both sides of Milson Rd at part of Cremorne Rd from 6am NYE to 3am 1 Jan and part of Bannerman St and Murdoch Ave from 3pm NYE until 3am NYD. Clearways are also in effect on nearby major roads including Falcon St and Military Rd between Crows Nest and Mosman from 3pm to 3am.</strong></p><p>Clearways are strict no-parking zones for all vehicle types, and apply even to local residents and TfNSW Mobility Scheme Permit holders. Check signs carefully as vehicles left in signposted clearways will be towed and a fee applies. If your vehicle is towed, you can search your vehicle registration at the <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/demerits-penalties-and-offences/offences/if-your-car-gets-towed/what-to-do\" rel=\"noopener noreferrer\" target=\"_blank\">Find My Car</a> website to find its new location, or alternatively call 132 701 to speak to an operator.</p>",
-        "arrangementElements": [
-          {
-            "html": "<p><strong>ROAD CLOSURES - CREMORNE POINT</strong></p><p><strong>FROM 9AM 31 DECEMBER 2026 TO 4AM 1 JANUARY 2027</strong></p><ul><li>Cremorne Rd between no. 15 Cremorne Rd and Milson Rd</li><li>Milson Rd between no. 3 Milson Rd and end</li><li>Murdoch St13 between Bannerman St and Milson Rd</li><li>Wulworra Ave between Cremorne Rd to end of street</li></ul><p><strong>Note</strong>: 13 Resident and rideshare access permitted between 9am and 5pm only. </p><p><strong>FROM 5PM 31 DECEMBER 2026 TO 3AM 1 JANUARY 2027</strong></p><ul><li>Iredale Ave from Boyle St</li></ul><p><strong>Note</strong>: Subject to Police discretion on the day roads may close earlier for pedestrian safety requirements. Vehicles parked within road closures will be restricted from exiting prior to roads reopening. </p><p><strong>SPECIAL EVENT CLEARWAYS</strong></p><p>Clearways are strict no parking zones for all vehicle types, and apply even to local residents and businesses with parking permits or TfNSW Mobility Scheme permit holders. If your vehicle is towed, you can search your vehicle registration at the <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/demerits-penalties-and-offences/offences/if-your-car-gets-towed/what-to-do\" rel=\"noopener noreferrer\" target=\"_blank\">Find My Car</a> website to find its new location, or alternatively call 132 701 to speak to an operator.</p><p><strong>CREMORNE POINT</strong></p><p><strong>FROM 6AM 31 DECEMBER 2026 TO 3AM 1 JANUARY 2027</strong></p><ul><li>Milson Rd between no. 3 Milson Rd and end of road</li><li>Cremorne Rd between no. 15 Cremorne Rd and Milson Rd</li></ul><p><strong>FROM 3PM 31 DECEMBER 2026 TO 3AM 1 JANUARY 2027</strong></p><ul><li>Bannerman Street between Murdoch Street and Claude Avenue (southern side)</li><li>Murdoch St Between Bannerman St and #23 Murdoch St</li></ul>",
-            "title": "Road closures & Special event clearways",
-            "id": "971559"
-          }
-        ],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1798635600000,
-        "displayName": "New Year's Eve",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "Cremorne Reserve",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "approaching",
-            "mainStreet": "Murdoch Street, Milson Road, Iredale Avenue",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "Cremorne Point",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 294732,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.2436273,
-          -33.8411886
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [
-          {
-            "linkText": "New Year's Eve at Taronga",
-            "linkURL": "https://events.mosman.nsw.gov.au/events/new-years-eve-taronga-tickets-sale-now"
-          },
-          {
-            "linkText": "Mosman Council",
-            "linkURL": "https://mosman.nsw.gov.au/"
-          },
-          {
-            "linkText": "NYE 2026 TfNSW Interactive Road Closure and Clearway map",
-            "linkURL": "https://experience.arcgis.com/experience/9b52f1476e524383b6d95bf7cfa34d95"
-          }
-        ],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": true,
-        "isNewIncident": false,
-        "publicTransport": "<p>Visit <a href=\"https://transportnsw.info/sydney-nye\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
-        "impactingNetwork": true,
-        "subCategoryB": null,
-        "arrangementAttachments": [
-          {
-            "displayName": "NYE26_MosmanTarongaZoo_RoadClosuresClearwaysMap",
-            "fileName": "NYE26_MosmanTarongaZoo_RoadClosuresClearwaysMap.pdf",
-            "fileType": "PDF",
-            "linkName": "NYE26_MosmanTarongaZoo_RoadClosuresClearwaysMap",
-            "sizeInBytes": 910804,
-            "uniqueFileName": "760961_1794961137485_NYE26_MosmanTarongaZoo_RoadClosuresClearwaysMap.pdf"
-          }
-        ],
-        "isInitialReport": false,
-        "created": 1795752151000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Allow extra travel time",
-        "adviceB": "Check signage",
-        "adviceC": "Use public transport",
-        "end": 1798732800000,
-        "hideEndDate": false,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1798732802517,
-        "otherAdvice": "<p>Road closures have lifted in Mosman and around Taronga Zoo following tonight&#39;s New Year&#39;s Eve (NYE) celebrations.</p><p><strong>Special event clearways remain in place until 3am: </strong></p><ul><li><strong>Military Rd from Falcon St (Neutral Bay) to Spit Rd (Mosman)</strong></li><li>On sections of Athol Wharf Rd, Avenue Rd, Bradley Head Rd, Military Rd near Spit Rd, Belmont Rd and Raglan St, Spit Rd and Whiting Beach Rd.</li><li>Clearways are also in effect in Crows Nest and North Sydney, including along Falcon Street and Miller Street.</li></ul><p>Clearways are strict no-parking zones for all vehicle types, and apply even to local residents and TfNSW Mobility Scheme Permit holders. Check signs carefully as vehicles left in signposted clearways will be towed and a fee applies. If your vehicle is towed, you can search your vehicle registration at the <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/demerits-penalties-and-offences/offences/if-your-car-gets-towed/what-to-do\" rel=\"noopener noreferrer\" target=\"_blank\">Find My Car</a> website to find its new location, or alternatively call 132 701 to speak to an operator.</p>",
-        "arrangementElements": [
-          {
-            "html": "<p><strong>ROAD CLOSURES - MOSMAN</strong></p><p>Road closures affect both directions unless stated otherwise.</p><p><strong>FROM 3PM 31 DECEMBER TO 2AM 1 JANUARY</strong></p><ul><li>Athol Wharf Rd* from Bradleys Head Rd</li><li>Bradleys Head Rd* between Athol Wharf Rd and Whiting Beach Road</li></ul><p><strong>FROM 11.30PM 31 DECEMBER TO 2AM 1 JANUARY</strong></p><ul><li>Bradleys Head Rd^ between Thompson St and Whiting Beach Rd</li><li>Prince Albert St^ between Queen St and Milner St (northbound)</li><li>Thompson St^ between Bradleys Head Rd and Burrawong Ave</li><li>Whiting Beach Rd^ between Bradleys Head Rd and Prince Albert St</li></ul><p><strong>*Notes</strong>:</p><p>*Authorised route buses excepted.</p><p>^Road reopening will be at the discretion of NSW Police.</p><p><strong>SPECIAL EVENT CLEARWAYS - MOSMAN</strong></p><p>Clearways are on both sides of the road unless stated otherwise.</p><p>Clearways are strict no parking zones for all vehicle types, and apply even to local residents and businesses with parking permits or TfNSW Mobility Scheme permit holders. If your vehicle is towed, you can search your vehicle registration at the <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/demerits-penalties-and-offences/offences/if-your-car-gets-towed/what-to-do\" rel=\"noopener noreferrer\" target=\"_blank\">Find My Car</a> website to find its new location, or alternatively call 132 701 to speak to an operator.</p><p><strong>FROM 1PM 31 DECEMBER TO 3AM 1 JANUARY</strong></p><ul><li>Athol Wharf Rd from Bradleys Head Rd</li><li>Avenue Rd* from ~20m bus zone on Avenue Rd loop (western side)</li><li>Avenue Rd from ~10m no laying up zone on Avenue Rd loop (eastern side)</li><li>Bradleys Head Rd between Athol Wharf Rd and Whiting Beach Rd        </li><li>Spit Rd* between Awaba St and Punch St (eastern side)</li><li>Spit Rd between Punch St and Military Rd (eastern side)</li><li>Spit Rd between Military Rd and Medusa Street (western side)</li><li>Whiting Beach Rd between Bradleys Head Rd and Prince Albert St (northern side)</li></ul><p><strong>*Notes</strong>:</p><p>*Authorised route buses excepted.</p><p><strong>FROM 6PM 31 DECEMBER TO 3AM 1 JANUARY</strong></p><ul><li>Military Rd between Spit Rd and pedestrian crossing at Mandolong Rd</li><li>Military Rd between Belmont Rd and Raglan St</li><li>Military Rd between Prince Albert St and Raglan St (western side)</li></ul>",
-            "title": "Road Closures & Special Event Clearways",
-            "id": "971566"
-          }
-        ],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1798635600000,
-        "displayName": "New Year's Eve at Taronga Zoo",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "Bradleys Head Road",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "at",
-            "mainStreet": "Athol Wharf Road",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "Mosman",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 297440.0,
       "geometry": {
         "type": "Point",
@@ -1969,345 +1407,6 @@
             "region": "Central Coast",
             "secondLocation": "Donnison Street",
             "suburb": "Gosford",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 296433,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.223456,
-          -33.868688
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [
-          {
-            "linkText": "City of Sydney - New Year's Eve 2026",
-            "linkURL": "https://www.sydneynewyearseve.com/road-closures"
-          },
-          {
-            "linkText": "NYE 2026 TfNSW Interactive Road Closure and Clearway map",
-            "linkURL": "https://experience.arcgis.com/experience/9b52f1476e524383b6d95bf7cfa34d95"
-          }
-        ],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": true,
-        "isNewIncident": false,
-        "publicTransport": "<p>Visit <a href=\"https://transportnsw.info/sydney-nye\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
-        "impactingNetwork": false,
-        "subCategoryB": null,
-        "arrangementAttachments": [
-          {
-            "displayName": "NYE26_SydneyCBD_RoadClosureClearwayMap",
-            "fileName": "NYE26_SydneyCBD_RoadClosureClearwayMap.pdf",
-            "fileType": "PDF",
-            "linkName": "NYE26_SydneyCBD_RoadClosureClearwayMap",
-            "sizeInBytes": 1844850,
-            "uniqueFileName": "169462_1796078968274_NYE26_SydneyCBD_RoadClosureClearwayMap.pdf"
-          }
-        ],
-        "isInitialReport": false,
-        "created": 1796079129000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Allow extra travel time",
-        "adviceB": "Check signage",
-        "adviceC": "Use public transport",
-        "end": 1798736400000,
-        "hideEndDate": false,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1798736402451,
-        "otherAdvice": "<p>Road closures and parking restrictions will be in place this New Year&#39;s Eve around Potts Point.</p><ul><li><strong>From 6am to 4am</strong>: sections of Victoria St and McDonald Ln will be closed.</li><li><strong>From 7pm</strong> <strong>to 4am</strong>: sections of Victoria St and Challis Ave will be closed.</li></ul><p><strong>Special event clearway parking restrictions will be in effect on sections of Challis Ave, McDonald Ln and Victoria St from 6am on NYE until 4am on NYD.</strong></p><p>Clearways are strict no-parking zones for all vehicle types, and apply even to local residents and TfNSW Mobility Scheme Permit holders. Check signs carefully as vehicles left in signposted clearways will be towed and a fee applies. If your vehicle is towed, you can search your vehicle registration at the <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/demerits-penalties-and-offences/offences/if-your-car-gets-towed/what-to-do\" rel=\"noopener noreferrer\" target=\"_blank\">Find My Car</a> website to find its new location, or alternatively call 132 701 to speak to an operator.</p>",
-        "arrangementElements": [
-          {
-            "html": "<p><strong>ROAD CLOSURES</strong></p><p><strong>Potts Point</strong></p><p><strong>From 6am 31 Dec 2026 to 4am 1 Jan 2027</strong></p><ul><li>McDonald Ln between Victoria St and McDonald St</li><li>Victoria St between Challis Ave and McDonald Ln</li></ul><p><strong>Notes</strong>: managed residential exit only via Victoria St southbound, under traffic control. No managed entry.</p><p><strong>From 7pm 31 Dec 2025 to 4am 1 Jan 2026</strong></p><ul><li>Challis Ave between Macleay St and Victoria St Westbound</li><li>Victoria St between Challis Ave and Hughes St southbound</li><li>Victoria St between Orwell St and Challis Ave Northbound</li></ul><p><strong>SPECIAL EVENT CLEARWAYS</strong></p><p>Clearways are strict no parking zones for all vehicle types, and apply even to local residents and businesses with parking permits or TfNSW Mobility Scheme permit holders. If your vehicle is towed, you can search your vehicle registration at the <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/demerits-penalties-and-offences/offences/if-your-car-gets-towed/what-to-do\" rel=\"noopener noreferrer\" target=\"_blank\">Find My Car</a> website to find its new location, or alternatively call 132 701 to speak to an operator.</p><p><strong>Potts Point</strong></p><p><strong>From 6am 31 Dec 206 to 4am 1 Jan 2027</strong></p><ul><li>Challis Ave between Victoria St and no. 6 Challis Ave</li><li>McDonald Ln between Victoria St and 50m E of Victoria St</li><li>Victoria St between Challis St and McDonald Ln <strong>﻿</strong></li></ul>",
-            "title": "Road Closures & Special Event Clearways",
-            "id": "971575"
-          }
-        ],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1798635600000,
-        "displayName": "New Year's Eve",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "Challis Avenue",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "at",
-            "mainStreet": "Victoria Street",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "Potts Point",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 296598,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.2083763,
-          -33.8611029
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [
-          {
-            "linkText": "City of Sydney - New Year's Eve 2026",
-            "linkURL": "https://www.sydneynewyearseve.com/"
-          },
-          {
-            "linkText": "NYE 2026 TfNSW Interactive Road Closure and Clearway map",
-            "linkURL": "https://experience.arcgis.com/experience/9b52f1476e524383b6d95bf7cfa34d95"
-          },
-          {
-            "linkText": "NYE 2026 - Public Transport",
-            "linkURL": "https://transportnsw.info/events/2026/12/sydney-new-years-eve-2026"
-          }
-        ],
-        "headline": "Sydney New Year's Eve SYDNEY CBD Cahill Expressway, Macquarie St",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": true,
-        "isNewIncident": false,
-        "publicTransport": "<p>Transport services are returning to normal operations. Visit <a href=\"https://transportnsw.info/events/2023/12/sydney-new-years-eve-2023\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info/sydney-nye</a> for all the details.</p>",
-        "impactingNetwork": false,
-        "subCategoryB": null,
-        "arrangementAttachments": [
-          {
-            "displayName": "NYE26_SydneyCBD_RoadClosureClearwayMap",
-            "fileName": "NYE26_SydneyCBD_RoadClosureClearwayMap.pdf",
-            "fileType": "PDF",
-            "linkName": "NYE26_SydneyCBD_RoadClosureClearwayMap",
-            "sizeInBytes": 1844799,
-            "uniqueFileName": "792850_1797299225407_NYE26_SydneyCBD_RoadClosureClearwayMap.pdf"
-          },
-          {
-            "displayName": "NYE26_NorthSydney_RoadClosureClearwayMap",
-            "fileName": "NYE26_NorthSydney_RoadClosureClearwayMap.pdf",
-            "fileType": "PDF",
-            "linkName": "NYE26_NorthSydney_RoadClosureClearwayMap",
-            "sizeInBytes": 1313925,
-            "uniqueFileName": "396099_1796188916098_NYE26_NorthSydney_RoadClosureClearwayMap.pdf"
-          },
-          {
-            "displayName": "NYE26_BalmainBirchgrove_RoadClosuresClearwaysMap",
-            "fileName": "NYE26_BalmainBirchgrove_RoadClosuresClearwaysMap.pdf",
-            "fileType": "PDF",
-            "linkName": "NYE26_BalmainBirchgrove_RoadClosuresClearwaysMap",
-            "sizeInBytes": 1470178,
-            "uniqueFileName": "479515_1796188924757_NYE26_BalmainBirchgrove_RoadClosuresClearwaysMap.pdf"
-          }
-        ],
-        "isInitialReport": false,
-        "created": 1796189100000,
-        "isMajor": true,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Check signage",
-        "adviceB": "Use diversions",
-        "adviceC": " ",
-        "end": 1798743600000,
-        "hideEndDate": false,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1798743663611,
-        "otherAdvice": "<p><strong>Happy New Year! </strong></p><p>Most major road closures have reopened across the Sydney CBD. The Cahill Exp and part of Macquarie St remain closed.</p><p><strong>*CLOSED* until 6am 1 Jan. </strong>The Cahill Expressway southbound lanes 7 and 8 on the Harbour Bridge and Circular Quay Overpass is closed in both directions including on and off ramps at Macquarie St. Macquarie St north of Bridge St also remains closed. </p>",
-        "arrangementElements": [],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1798635600000,
-        "displayName": "Sydney New Year's Eve",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "-",
-            "mainStreet": "Cahill Expressway, Macquarie St",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "Sydney CBD",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 297990.0,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.2753615,
-          -33.8902248
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": true,
-        "isNewIncident": false,
-        "publicTransport": "<p>Plan your trip by transport at <a href=\"https://transportnsw.info\" target=\"_blank\">transportnsw.info</a>.</p>",
-        "impactingNetwork": false,
-        "subCategoryB": null,
-        "arrangementAttachments": [
-          {
-            "displayName": "NYE2026_Bondi_ElrowXXL_ClosureClearwayMap",
-            "fileName": "NYE2026_Bondi_ElrowXXL_ClosureClearwayMap.pdf",
-            "fileType": "PDF",
-            "linkName": "NYE2026_Bondi_ElrowXXL_ClosureClearwayMap",
-            "sizeInBytes": 499927,
-            "uniqueFileName": "372694_1797292045931_NYE2026_Bondi_ElrowXXL_ClosureClearwayMap.pdf"
-          }
-        ],
-        "isInitialReport": false,
-        "created": 1797292116000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Use public transport",
-        "adviceB": "Check signage",
-        "adviceC": "Allow extra travel time",
-        "end": 1798765200000,
-        "hideEndDate": false,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1798765246176,
-        "otherAdvice": "<p>Up to 15,000 people are expected at the Elrow XXL New Year&#39;s Eve music festival at Bondi Beach, from 6pm to 12.30am.</p><p><strong>Road closures</strong></p><p><strong>From 11.30pm Thursday 31 December to 1.30am Friday 1 January</strong></p><ul><li>Campbell Parade southbound from Curlewis Street to Hall Street</li></ul><p><strong>Carpark Closures &amp; Special Event Clearways</strong></p><p><strong>Queen Elizabeth Drive - Southern half closed</strong></p><ul><li>Queen Elizabeth Drive (south of Bondi Pavilion) closed from 12pm on Wednesday 30 December 2026 until 12pm on Friday 1 January 2027.</li><li>Enter and exit Queen Elizabeth Drive (north) from the northern end during this time.</li></ul><p><strong>Park Drive South Carpark</strong></p><ul><li>Closed from 10pm on Sunday 27 December 2026, until 8pm on Monday 4 January 2027.</li></ul><p>Clearways are strict no-parking zones for all vehicle types, and apply even to local residents and businesses with parking permits or TfNSW Mobility Scheme permit holders. If your vehicle is towed, you can search your vehicle registration at the <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/demerits-penalties-and-offences/offences/if-your-car-gets-towed/what-to-do\" rel=\"noopener noreferrer\" target=\"_blank\">Find My Car</a> website to find its new location, or alternatively call 132 701 to speak to an operator.</p>",
-        "arrangementElements": [],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1798635600000,
-        "displayName": "New Year's Eve music festival",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "Beach Road",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "between",
-            "mainStreet": "Campbell Parade",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "Curlewis Street",
-            "suburb": "Bondi",
-            "trafficVolume": ""
-          }
-        ],
-        "isLocalRoad": "State road",
-        "CategoryIcon": "PublicEvent"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 297441,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.2163292,
-          -33.8687492
-        ],
-        "collections": []
-      },
-      "properties": {
-        "webLinks": [],
-        "headline": "",
-        "periods": [],
-        "speedLimit": -1,
-        "weblinkUrl": null,
-        "expectedDelay": -1,
-        "ended": true,
-        "isNewIncident": false,
-        "publicTransport": "<p>Visit <a href=\"https://transportnsw.info/events/2027/01/field-day\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
-        "impactingNetwork": true,
-        "subCategoryB": null,
-        "arrangementAttachments": [],
-        "isInitialReport": false,
-        "created": 1797721203000,
-        "isMajor": false,
-        "name": null,
-        "subCategoryA": "null",
-        "adviceA": "Allow extra travel time",
-        "adviceB": "Use public transport",
-        "adviceC": " ",
-        "end": 1798808340000,
-        "hideEndDate": false,
-        "incidentKind": "Planned",
-        "mainCategory": "SPECIAL EVENT",
-        "lastUpdated": 1798808385827,
-        "otherAdvice": "<p><strong>Field Day music festival at The Domain Sydney on New Year&#39;s Day from 12pm to 11pm.</strong></p><p>With thousands of people expected, traffic will be heavier than usual within the Sydney CBD on Macquarie St, College St and William St.</p><p>Roads around The Domain Sydney will close for crowd safety before, during and after the event.</p><p>Motorists should avoid driving through the area or expect delays and detours, and watch out for pedestrians in the area.</p><p><strong>Road closures</strong></p><p>From 7pm until midnight approx: </p><ul><li>Art Gallery Road from Hospital Road to Mrs Macquarie’s Road will be closed to incoming traffic. </li></ul><p>From 10pm until midnight approx:</p><ul><li>St Marys Rd from Prince Albert Road to Sir John Young Crescent</li><li>Prince Albert Road from Macquarie Street to Art Gallery Road</li><li>Hospital Road from Art Gallery Road to Shakespeare Place</li><li>Macquarie Street from Hunter Street to Prince Albert Road</li><li>St James Road from Elizabeth Street to Macquarie Street</li><li>College Street from Park Street to Prince Albert Road</li><li>Cathedral Street at St Marys Road</li></ul><p>If you are catching rideshare or taxis, use the dedicated drop-off location on Hospital Road at Art Gallery Road. For pick-ups after the event head towards Elizabeth Street or Sir John Young Crescent.  </p>",
-        "arrangementElements": [],
-        "diversions": "",
-        "additionalInfo": [],
-        "weblinkName": null,
-        "attendingGroups": null,
-        "encodedPolylines": [],
-        "duration": null,
-        "start": 1798722000000,
-        "displayName": "Music Festival",
-        "roads": [
-          {
-            "conditionTendency": "",
-            "crossStreet": "The Domain Sydney",
-            "delay": "",
-            "impactedLanes": [],
-            "locationQualifier": "to",
-            "mainStreet": "Macquarie St, Prince Albert Rd, College St, Art Gallery Rd",
-            "quadrant": "",
-            "queueLength": 0,
-            "region": "Sydney",
-            "secondLocation": "",
-            "suburb": "Sydney CBD",
             "trafficVolume": ""
           }
         ],
@@ -2384,6 +1483,358 @@
             "region": "Sydney",
             "secondLocation": "",
             "suburb": "Parramatta",
+            "trafficVolume": ""
+          }
+        ],
+        "isLocalRoad": "State road",
+        "CategoryIcon": "PublicEvent"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 299745,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.7783286,
+          -34.0707125
+        ],
+        "collections": []
+      },
+      "properties": {
+        "webLinks": [],
+        "headline": "",
+        "periods": [],
+        "speedLimit": -1,
+        "weblinkUrl": null,
+        "expectedDelay": -1,
+        "ended": true,
+        "isNewIncident": false,
+        "publicTransport": "",
+        "impactingNetwork": true,
+        "subCategoryB": null,
+        "arrangementAttachments": [],
+        "isInitialReport": false,
+        "created": 1798848120000,
+        "isMajor": false,
+        "name": null,
+        "subCategoryA": "null",
+        "adviceA": "Plan your journey",
+        "adviceB": "Allow extra travel time",
+        "adviceC": " ",
+        "incidentKind": "Unplanned",
+        "mainCategory": "HEAVY HOLIDAY TRAFFIC",
+        "lastUpdated": 1798855653367,
+        "otherAdvice": "",
+        "arrangementElements": [],
+        "diversions": "",
+        "additionalInfo": [],
+        "weblinkName": null,
+        "attendingGroups": null,
+        "encodedPolylines": [],
+        "displayName": "HEAVY HOLIDAY TRAFFIC",
+        "roads": [
+          {
+            "conditionTendency": "",
+            "crossStreet": "",
+            "delay": "",
+            "impactedLanes": [
+              {
+                "affectedDirection": "Southbound",
+                "closedLanes": "",
+                "description": "",
+                "extent": "Affected",
+                "numberOfLanes": "",
+                "roadType": ""
+              }
+            ],
+            "locationQualifier": "-",
+            "mainStreet": "Hume Motorway",
+            "quadrant": "",
+            "queueLength": 0,
+            "region": "Sydney",
+            "secondLocation": "",
+            "suburb": "Mount Annan",
+            "trafficVolume": ""
+          }
+        ],
+        "isLocalRoad": "State road",
+        "CategoryIcon": "ChangedConditions"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 297312,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1179495,
+          -33.7031541
+        ],
+        "collections": []
+      },
+      "properties": {
+        "webLinks": [
+          {
+            "linkText": "Holiday and Journey Planning",
+            "linkURL": "https://www.nsw.gov.au/driving-boating-and-transport/plan-your-trip/holiday-driving/holiday-and-journey-planning"
+          }
+        ],
+        "headline": "",
+        "periods": [],
+        "speedLimit": -1,
+        "weblinkUrl": null,
+        "expectedDelay": -1,
+        "ended": false,
+        "isNewIncident": false,
+        "publicTransport": "",
+        "impactingNetwork": false,
+        "subCategoryB": null,
+        "arrangementAttachments": [],
+        "isInitialReport": false,
+        "created": 1797221372000,
+        "isMajor": false,
+        "name": null,
+        "subCategoryA": "null",
+        "adviceA": "Plan your journey",
+        "adviceB": "Allow extra travel time",
+        "adviceC": " ",
+        "end": 1801399500000,
+        "hideEndDate": true,
+        "incidentKind": "Planned",
+        "mainCategory": "SPECIAL EVENT",
+        "lastUpdated": 1798867429015,
+        "otherAdvice": "<p>High volumes of holiday traffic are expected from Wahroonga to Calga on the M1 Pacific Motorway during peak holiday travel periods.</p><p>For details about known holiday traffic pinch points, see the NSW Holiday and Journey planning <a href=\"https://www.nsw.gov.au/driving-boating-and-transport/plan-your-trip/holiday-driving/holiday-and-journey-planning\" rel=\"noopener noreferrer\" target=\"_blank\">website</a>.</p>",
+        "arrangementElements": [],
+        "diversions": "",
+        "additionalInfo": [],
+        "weblinkName": null,
+        "attendingGroups": null,
+        "encodedPolylines": [],
+        "duration": null,
+        "start": 1797512400000,
+        "displayName": "HOLIDAY TRAFFIC EXPECTED",
+        "roads": [
+          {
+            "conditionTendency": "",
+            "crossStreet": "",
+            "delay": "",
+            "impactedLanes": [],
+            "locationQualifier": "-",
+            "mainStreet": "M1 Pacific Motorway",
+            "quadrant": "",
+            "queueLength": 0,
+            "region": "Sydney",
+            "secondLocation": "",
+            "suburb": "Wahroonga to Calga",
+            "trafficVolume": ""
+          }
+        ],
+        "isLocalRoad": "State road",
+        "CategoryIcon": "PublicEvent"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 299741,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.523864,
+          -28.1838114
+        ],
+        "collections": []
+      },
+      "properties": {
+        "webLinks": [],
+        "headline": "",
+        "periods": [],
+        "speedLimit": -1,
+        "weblinkUrl": null,
+        "expectedDelay": -1,
+        "ended": true,
+        "isNewIncident": false,
+        "publicTransport": "",
+        "impactingNetwork": true,
+        "subCategoryB": null,
+        "arrangementAttachments": [],
+        "isInitialReport": false,
+        "created": 1798846572000,
+        "isMajor": false,
+        "name": null,
+        "subCategoryA": "null",
+        "adviceA": "Expect delays",
+        "adviceB": "Plan your journey",
+        "adviceC": " ",
+        "incidentKind": "Unplanned",
+        "mainCategory": "HEAVY HOLIDAY TRAFFIC",
+        "lastUpdated": 1798868409738,
+        "otherAdvice": "",
+        "arrangementElements": [],
+        "diversions": "",
+        "additionalInfo": [],
+        "weblinkName": null,
+        "attendingGroups": [
+          "Transport for NSW"
+        ],
+        "encodedPolylines": [],
+        "displayName": "HEAVY HOLIDAY TRAFFIC",
+        "roads": [
+          {
+            "conditionTendency": "",
+            "crossStreet": "Queensland border",
+            "delay": "",
+            "impactedLanes": [
+              {
+                "affectedDirection": "Southbound",
+                "closedLanes": "",
+                "description": "",
+                "extent": "Affected",
+                "numberOfLanes": "",
+                "roadType": ""
+              }
+            ],
+            "locationQualifier": "between",
+            "mainStreet": "M1 Pacific Motorway",
+            "quadrant": "",
+            "queueLength": 0,
+            "region": "North Coast NSW",
+            "secondLocation": "Kennedy Drive",
+            "suburb": "Tweed Heads West",
+            "trafficVolume": "Heavy"
+          }
+        ],
+        "isLocalRoad": "State road",
+        "CategoryIcon": "ChangedConditions"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 297442,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2257157,
+          -33.908181
+        ],
+        "collections": []
+      },
+      "properties": {
+        "webLinks": [],
+        "headline": "",
+        "periods": [],
+        "speedLimit": -1,
+        "weblinkUrl": null,
+        "expectedDelay": -1,
+        "ended": true,
+        "isNewIncident": false,
+        "publicTransport": "<p>Visit <a href=\"https://transportnsw.info/events/2027/01/royal-randwick-race-day\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip</p>",
+        "impactingNetwork": false,
+        "subCategoryB": null,
+        "arrangementAttachments": [],
+        "isInitialReport": false,
+        "created": 1797471348000,
+        "isMajor": false,
+        "name": null,
+        "subCategoryA": "null",
+        "adviceA": "Allow extra travel time",
+        "adviceB": "Use public transport",
+        "adviceC": " ",
+        "end": 1798876800000,
+        "hideEndDate": true,
+        "incidentKind": "Planned",
+        "mainCategory": "SPECIAL EVENT",
+        "lastUpdated": 1798876846215,
+        "otherAdvice": "<p><strong>Royal Randwick Race Day at Royal Randwick Racecourse</strong>. First race from 12.35pm, last race from 6pm.</p><p>Traffic will be heavier than usual on Anzac Pde, Doncaster Ave, High St, Alison Rd and Darley Rd as crowds travel to and from the event.</p><p>Motorists should allow extra travel time and be aware of increased pedestrian activity on local roads.</p>",
+        "arrangementElements": [],
+        "diversions": "",
+        "additionalInfo": [],
+        "weblinkName": null,
+        "attendingGroups": null,
+        "encodedPolylines": [],
+        "duration": null,
+        "start": 1798808400000,
+        "displayName": "Race Day",
+        "roads": [
+          {
+            "conditionTendency": "",
+            "crossStreet": "Royal Randwick Racecourse",
+            "delay": "",
+            "impactedLanes": [],
+            "locationQualifier": "approaching",
+            "mainStreet": "Anzac Parade, Alison Road, High Street",
+            "quadrant": "",
+            "queueLength": 0,
+            "region": "Sydney",
+            "secondLocation": "",
+            "suburb": "Randwick",
+            "trafficVolume": ""
+          }
+        ],
+        "isLocalRoad": "State road",
+        "CategoryIcon": "PublicEvent"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 296558,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.069254,
+          -33.8436627
+        ],
+        "collections": []
+      },
+      "properties": {
+        "webLinks": [],
+        "headline": "",
+        "periods": [],
+        "speedLimit": -1,
+        "weblinkUrl": null,
+        "expectedDelay": -1,
+        "ended": true,
+        "isNewIncident": false,
+        "publicTransport": "<p>Trackwork on match days may affect your journey. Visit <a href=\"https://transportnsw.info/events\" rel=\"noopener noreferrer\" target=\"_blank\">transportnsw.info</a> to plan your trip.</p>",
+        "impactingNetwork": false,
+        "subCategoryB": null,
+        "arrangementAttachments": [],
+        "isInitialReport": false,
+        "created": 1796603243000,
+        "isMajor": false,
+        "name": null,
+        "subCategoryA": "null",
+        "adviceA": "Use public transport",
+        "adviceB": "Allow extra travel time",
+        "adviceC": " ",
+        "end": 1798884000000,
+        "hideEndDate": true,
+        "incidentKind": "Planned",
+        "mainCategory": "SPECIAL EVENT",
+        "lastUpdated": 1798884045924,
+        "otherAdvice": "<p><a href=\"https://www.sydneyshowground.com.au/whats-on/sydney-thunder-vs-perth-scorchers/\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>Sydney Thunder v Perth Scorchers</strong></a> <strong>on Saturday 2 January at ENGIE Stadium</strong>. Start of play at 7.15pm and end of play at 10.30pm (approx).</p><p>Olympic Park will be very busy with thousands of people attending the match alongside other events in the park.</p><p>Motorists should car pool with their group and allow plenty of extra travel time on the M4, Parramatta Rd, Homebush Bay Drive, Silverwater Rd, Centenary Dr and Concord Rd. </p><p>Parking is in high demand so <a href=\"https://www.sydneyolympicpark.nsw.gov.au/parking\" rel=\"noopener noreferrer\" target=\"_blank\">pre-book your parking online</a> ahead of time to secure a space – available until 11:59pm the night before the event unless sold out prior. </p><p>To get to your carpark and avoid the heavy traffic congestion expected at the Homebush Bay Drive roundabout, use Silverwater Road, Holker Street and Hill Road.</p><p>Sydney Olympic Park Authority may close local roads in the precinct to ensure pedestrian safety during the event. View the <a href=\"https://www.sydneyolympicpark.nsw.gov.au/map\" rel=\"noopener noreferrer\" target=\"_blank\">interactive map</a> for closure details</p>",
+        "arrangementElements": [],
+        "diversions": "",
+        "additionalInfo": [],
+        "weblinkName": null,
+        "attendingGroups": null,
+        "encodedPolylines": [],
+        "duration": null,
+        "start": 1797598800000,
+        "displayName": "BBL",
+        "roads": [
+          {
+            "conditionTendency": "",
+            "crossStreet": "ENGIE Stadium",
+            "delay": "",
+            "impactedLanes": [],
+            "locationQualifier": "approaching",
+            "mainStreet": "M4 Motorway, Homebush Bay Drive, Parramatta Road, Centenary Drive",
+            "quadrant": "",
+            "queueLength": 0,
+            "region": "Sydney",
+            "secondLocation": "",
+            "suburb": "Sydney Olympic Park",
             "trafficVolume": ""
           }
         ],
